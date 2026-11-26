@@ -1,5 +1,9 @@
+<p align="center">
+  <img src="assets/rusty_tussock_img.jpg" alt="Project Logo" width="200" />
+</p>
+
 ## Tussock
-***
+
 [![License](https://img.shields.io/badge/License-Apache_2.0_%2B_Commons_Clause-brightgreen.svg)](./LICENSE.txt)
 ![Version](https://img.shields.io/badge/version-0.0.1-informational)
 
