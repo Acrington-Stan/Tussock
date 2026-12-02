@@ -1,5 +1,7 @@
 .idea/
 /target
 /.venv/
-/assets
 Cargo.lock
+*.pdb
+*.pyd
+/tests

@@ -16,5 +16,13 @@ be slow on larger datasets, especially time-of-flight (ToF) data.
 ### Unit-binning 
 ***
 &nbsp; One of the most fundamental ways to reduce data volume is to unit-bin 
-the MSI hypercube. This essentially means the data is rounded to the nearest whole
-integer. 
+the MSI hypercube. This essentially means the data points are rounded to the nearest whole
+integer. There are two helper options to load and create unit-binned cubes, either the standard way 
+via `h5py` or lazily via `dask`. Both loading methods use the same core binning function found
+in `tussock.core` - which can be used itself if a helper is not needed.
+```python
+# Load data via dask
+from tussock.dask_cube import dask_cube
+# Load data via h5py 
+from tussock.cube import unit_cube
+```

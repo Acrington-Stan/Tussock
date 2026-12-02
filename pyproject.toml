@@ -7,3 +7,7 @@ name = "tussock"
 version = "0.0.1"
 requires-python = ">=3.13"
 dependencies = ["numpy>=1.26"]
+
+[tool.maturin]
+python-source = "helpers"
+module-name = "tussock.core"
